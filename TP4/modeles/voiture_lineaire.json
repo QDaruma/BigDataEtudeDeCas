@@ -1,0 +1,9 @@
+{
+  "modele": "prix = a * km + b",
+  "unites": "km en milliers, prix en k€",
+  "a": -0.069937,
+  "b": 23.920514,
+  "alpha": 0.1,
+  "iterations": 143,
+  "rmse_test_k_euros": 1.893
+}
